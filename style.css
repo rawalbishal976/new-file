@@ -1,0 +1,161 @@
+/* style.css - Community Wellbeing Hub */
+/* Based on Stitch-generated design with extensions */
+
+/* Tailwind CDN is already included in your HTML - this CSS adds extras */
+/* Keep your existing Tailwind CDN in all HTML files */
+
+/* Custom styles beyond Tailwind */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+}
+
+body {
+    font-family: 'Public Sans', sans-serif;
+    min-height: max(884px, 100dvh);
+}
+
+.glass-header {
+    background: rgba(246, 250, 249, 0.95);
+    backdrop-filter: blur(20px);
+}
+
+/* Skip to main content - accessibility */
+.skip-to-content {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #005050;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    text-decoration: none;
+}
+
+.skip-to-content:focus {
+    top: 0;
+}
+
+/* Mobile Navigation Menu */
+.mobile-nav {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 1rem;
+    transform: translateY(-120%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 40;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 0 0 1rem 1rem;
+}
+
+.mobile-nav.open {
+    transform: translateY(0);
+}
+
+.mobile-nav a {
+    display: block;
+    padding: 0.75rem 1rem;
+    font-weight: 500;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s;
+}
+
+.mobile-nav a:hover {
+    background-color: #eaefed;
+}
+
+/* Desktop Navigation - hidden on mobile */
+.desktop-nav {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .desktop-nav {
+        display: flex;
+        gap: 1.5rem;
+        align-items: center;
+    }
+    
+    .mobile-menu-btn {
+        display: none;
+    }
+}
+
+/* Form Styles */
+.form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #bec9c8;
+    border-radius: 0.75rem;
+    font-family: 'Public Sans', sans-serif;
+    transition: all 0.2s;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #006a6a;
+    box-shadow: 0 0 0 3px rgba(0, 106, 106, 0.1);
+}
+
+.form-input.error {
+    border-color: #ba1a1a;
+    background-color: #ffdad6;
+}
+
+.error-message {
+    color: #ba1a1a;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+}
+
+/* Calendar Styles */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+}
+
+.calendar-day {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    background-color: #f0f4f3;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.calendar-day:hover {
+    background-color: #84d4d3;
+}
+
+.calendar-day.has-event {
+    background-color: #006a6a;
+    color: white;
+}
+
+.calendar-day.selected {
+    background-color: #005050;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 80, 80, 0.3);
+}
+
+/* Touch targets for accessibility */
+.touch-target {
+    min-height: 48px;
+    min-width: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
