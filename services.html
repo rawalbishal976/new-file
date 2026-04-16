@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Community Wellbeing Hub - Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="stylesheet" href="style.css"/>
+<script src="main.js"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error": "#ffffff", "inverse-primary": "#84d4d3", "on-secondary-fixed": "#0a1f16", "surface-variant": "#dfe3e2", "on-tertiary-container": "#b9def2", "tertiary": "#264b5b", "surface-bright": "#f6faf9", "surface-container": "#eaefed", "surface": "#f6faf9", "inverse-surface": "#2c3131", "on-primary": "#ffffff", "tertiary-fixed": "#c2e8fc", "error-container": "#ffdad6", "tertiary-container": "#3f6374", "primary-fixed": "#a0f0f0", "primary": "#005050", "inverse-on-surface": "#edf2f0", "background": "#f6faf9", "secondary-fixed": "#d0e8d9", "on-secondary-fixed-variant": "#364b40", "on-primary-fixed": "#002020", "surface-container-high": "#e5e9e7", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "outline-variant": "#bec9c8", "secondary-fixed-dim": "#b4ccbd", "secondary": "#4d6357", "on-primary-container": "#97e7e6", "on-surface": "#181d1c", "primary-container": "#006a6a", "surface-container-highest": "#dfe3e2", "on-tertiary-fixed": "#001f2a", "on-tertiary-fixed-variant": "#264b5b", "surface-container-low": "#f0f4f3", "on-error-container": "#93000a", "on-secondary-container": "#51685b", "outline": "#6e7979", "tertiary-fixed-dim": "#a7ccdf", "error": "#ba1a1a", "secondary-container": "#cde6d6", "surface-container-lowest": "#ffffff", "on-surface-variant": "#3e4948", "surface-dim": "#d6dbd9", "surface-tint": "#006a6a", "on-background": "#181d1c", "on-primary-fixed-variant": "#004f4f", "primary-fixed-dim": "#84d4d3"
+            },
+            "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+            "fontFamily": { "headline": ["Public Sans"], "body": ["Public Sans"], "label": ["Public Sans"] }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+
+<a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+<header class="fixed top-0 w-full z-50 glass-header shadow-sm flex items-center justify-between px-4 md:px-6 h-16">
+    <h1 class="text-xl font-bold text-[#005050]"><a href="index.html">Community Wellbeing Hub</a></h1>
+    <nav class="desktop-nav">
+        <a href="index.html" class="text-on-surface-variant hover:text-primary transition-colors">Home</a>
+        <a href="services.html" class="text-primary font-bold transition-colors">Services</a>
+        <a href="events.html" class="text-on-surface-variant hover:text-primary transition-colors">Events</a>
+        <a href="booking.html" class="text-on-surface-variant hover:text-primary transition-colors">Bookings</a>
+        <a href="news.html" class="text-on-surface-variant hover:text-primary transition-colors">News</a>
+        <a href="contact.html" class="text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <button id="mobileMenuBtn" class="mobile-menu-btn text-[#005050] active:scale-95 transition-transform p-2 hover:bg-[#eaefed] rounded-full touch-target">
+        <span id="menuIcon" class="material-symbols-outlined">menu</span>
+    </button>
+</header>
+
+<div id="mobileNav" class="mobile-nav">
+    <nav class="flex flex-col gap-1">
+        <a href="index.html">Home</a><a href="services.html">Services</a><a href="events.html">Events</a>
+        <a href="booking.html">Bookings</a><a href="news.html">News</a><a href="contact.html">Contact</a>
+    </nav>
+</div>
+
+<main id="main-content" class="pt-16 pb-12 flex-grow">
+<section class="px-6 py-12 bg-primary-container text-on-primary-container">
+    <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Services</h1>
+        <p class="text-lg opacity-90">Find the support you need, when you need it. All services are free and open to local residents.</p>
+    </div>
+</section>
+
+<section class="px-6 py-16">
+    <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Service 1 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">psychology</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Mental Health Support</h3>
+                <p class="text-on-surface-variant mb-4">Confidential counseling, peer support groups, and professional guidance.</p>
+                <div class="text-sm text-primary font-medium">Weekly drop-ins: Mon & Wed 10am-4pm</div>
+            </div>
+            
+            <!-- Service 2 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">fitness_center</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Physical Activity & Exercise</h3>
+                <p class="text-on-surface-variant mb-4">Walking groups, chair exercises, yoga, and gentle movement classes.</p>
+                <div class="text-sm text-primary font-medium">Daily classes for all abilities</div>
+            </div>
+            
+            <!-- Service 3 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">family_restroom</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Family & Carers Support</h3>
+                <p class="text-on-surface-variant mb-4">Parenting workshops, youth activities, and respite for carers.</p>
+                <div class="text-sm text-primary font-medium">Family sessions every Saturday</div>
+            </div>
+            
+            <!-- Service 4 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">elderly</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Older Adult Services</h3>
+                <p class="text-on-surface-variant mb-4">Social groups, lunch clubs, befriending services, and wellbeing checks.</p>
+                <div class="text-sm text-primary font-medium">Monday-Friday, 9am-3pm</div>
+            </div>
+            
+            <!-- Service 5 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">volunteer_activism</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Volunteering Opportunities</h3>
+                <p class="text-on-surface-variant mb-4">Give back to your community. Training and support provided.</p>
+                <div class="text-sm text-primary font-medium">Flexible hours available</div>
+            </div>
+            
+            <!-- Service 6 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">handshake</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Benefits & Money Advice</h3>
+                <p class="text-on-surface-variant mb-4">Free, confidential advice on benefits, debt, and housing support.</p>
+                <div class="text-sm text-primary font-medium">Book a 1:1 appointment</div>
+            </div>
+            
+            <!-- Service 7 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">groups</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Social Prescribing</h3>
+                <p class="text-on-surface-variant mb-4">Connect with community activities and non-medical support.</p>
+                <div class="text-sm text-primary font-medium">Referral from GP or self-refer</div>
+            </div>
+            
+            <!-- Service 8 -->
+            <div class="bg-surface-container-low p-6 rounded-2xl hover:shadow-lg transition-shadow">
+                <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-primary mb-4">
+                    <span class="material-symbols-outlined">digital_wellbeing</span>
+                </div>
+                <h3 class="text-xl font-bold text-on-surface mb-2">Digital Skills Support</h3>
+                <p class="text-on-surface-variant mb-4">Learn to use computers, smartphones, and access online services safely.</p>
+                <div class="text-sm text-primary font-medium">One-to-one sessions available</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-surface-container-low px-6 py-12 text-center">
+    <div class="max-w-2xl mx-auto">
+        <h3 class="text-2xl font-bold text-primary mb-4">Need help finding the right service?</h3>
+        <p class="text-on-surface-variant mb-6">Our friendly team can guide you to the support you need.</p>
+        <a href="contact.html" class="inline-block bg-primary text-on-primary font-semibold py-3 px-8 rounded-xl hover:bg-primary-container transition-colors">Contact our support team</a>
+    </div>
+</section>
+</main>
+
+<footer class="bg-[#f0f4f3] w-full mt-auto rounded-t-3xl flex flex-col items-center text-center p-10 gap-6">
+    <div><span class="font-bold text-[#005050] text-xl">Community Wellbeing Hub</span>
+    <p class="text-sm text-[#3e4948] max-w-sm">123 Civic Plaza, Community City, CC1 2XY<br/>Tel: 0123 456 7890 | Email: hello@wellbeinghub.org</p></div>
+    <nav class="flex flex-wrap justify-center gap-6">
+        <a href="contact.html" class="text-sm text-[#3e4948] hover:text-[#006a6a]">Contact Us</a>
+        <a href="services.html" class="text-sm text-[#3e4948] hover:text-[#006a6a]">Quick Links</a>
+        <a href="contact.html" class="text-sm text-[#3e4948] hover:text-[#006a6a] underline">Accessibility Statement</a>
+    </nav>
+    <div class="pt-6 border-t border-outline-variant w-full opacity-30"></div>
+    <p class="text-sm text-[#3e4948]">© 2026 Community Wellbeing Hub. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

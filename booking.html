@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Community Wellbeing Hub - Book an Event</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link rel="stylesheet" href="style.css"/>
+<script src="main.js"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: { extend: { "colors": { "on-error": "#ffffff", "inverse-primary": "#84d4d3", "on-secondary-fixed": "#0a1f16", "surface-variant": "#dfe3e2", "on-tertiary-container": "#b9def2", "tertiary": "#264b5b", "surface-bright": "#f6faf9", "surface-container": "#eaefed", "surface": "#f6faf9", "inverse-surface": "#2c3131", "on-primary": "#ffffff", "tertiary-fixed": "#c2e8fc", "error-container": "#ffdad6", "tertiary-container": "#3f6374", "primary-fixed": "#a0f0f0", "primary": "#005050", "inverse-on-surface": "#edf2f0", "background": "#f6faf9", "secondary-fixed": "#d0e8d9", "on-secondary-fixed-variant": "#364b40", "on-primary-fixed": "#002020", "surface-container-high": "#e5e9e7", "on-secondary": "#ffffff", "on-tertiary": "#ffffff", "outline-variant": "#bec9c8", "secondary-fixed-dim": "#b4ccbd", "secondary": "#4d6357", "on-primary-container": "#97e7e6", "on-surface": "#181d1c", "primary-container": "#006a6a", "surface-container-highest": "#dfe3e2", "on-tertiary-fixed": "#001f2a", "on-tertiary-fixed-variant": "#264b5b", "surface-container-low": "#f0f4f3", "on-error-container": "#93000a", "on-secondary-container": "#51685b", "outline": "#6e7979", "tertiary-fixed-dim": "#a7ccdf", "error": "#ba1a1a", "secondary-container": "#cde6d6", "surface-container-lowest": "#ffffff", "on-surface-variant": "#3e4948", "surface-dim": "#d6dbd9", "surface-tint": "#006a6a", "on-background": "#181d1c", "on-primary-fixed-variant": "#004f4f", "primary-fixed-dim": "#84d4d3" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "fontFamily": { "headline": ["Public Sans"], "body": ["Public Sans"], "label": ["Public Sans"] } } } }
+</script>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+
+<a href="#main-content" class="skip-to-content">Skip to main content</a>
+
+<header class="fixed top-0 w-full z-50 glass-header shadow-sm flex items-center justify-between px-4 md:px-6 h-16">
+    <h1 class="text-xl font-bold text-[#005050]"><a href="index.html">Community Wellbeing Hub</a></h1>
+    <nav class="desktop-nav">
+        <a href="index.html" class="text-on-surface-variant hover:text-primary transition-colors">Home</a>
+        <a href="services.html" class="text-on-surface-variant hover:text-primary transition-colors">Services</a>
+        <a href="events.html" class="text-on-surface-variant hover:text-primary transition-colors">Events</a>
+        <a href="booking.html" class="text-primary font-bold transition-colors">Bookings</a>
+        <a href="news.html" class="text-on-surface-variant hover:text-primary transition-colors">News</a>
+        <a href="contact.html" class="text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <button id="mobileMenuBtn" class="mobile-menu-btn text-[#005050] active:scale-95 transition-transform p-2 hover:bg-[#eaefed] rounded-full touch-target">
+        <span id="menuIcon" class="material-symbols-outlined">menu</span>
+    </button>
+</header>
+
+<div id="mobileNav" class="mobile-nav">
+    <nav class="flex flex-col gap-1"><a href="index.html">Home</a><a href="services.html">Services</a><a href="events.html">Events</a><a href="booking.html">Bookings</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav>
+</div>
+
+<main id="main-content" class="pt-16 pb-12 flex-grow">
+<section class="px-6 py-12 bg-primary-container text-on-primary-container">
+    <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Book an Event</h1>
+        <p class="text-lg opacity-90">Complete the form below to register for your chosen event.</p>
+    </div>
+</section>
+
+<section class="px-6 py-12">
+    <div class="max-w-2xl mx-auto">
+        <div id="bookingForm" class="bg-surface-container-lowest rounded-2xl p-8 shadow-lg">
+            
+            <!-- Success Message (hidden initially) -->
+            <div id="successMessage" class="hidden bg-secondary-container text-on-secondary-container p-6 rounded-xl mb-6 text-center">
+                <span class="material-symbols-outlined text-4xl mb-2">check_circle</span>
+                <h3 class="text-xl font-bold mb-2">Booking Confirmed!</h3>
+                <p>Thank you for your booking. You will receive a confirmation email shortly.</p>
+                <a href="events.html" class="inline-block mt-4 bg-primary text-on-primary px-6 py-2 rounded-lg">Browse more events</a>
+            </div>
+            
+            <!-- Booking Form -->
+            <form id="bookingFormElement">
+                <div class="mb-6">
+                    <label class="block font-semibold mb-2 text-on-surface">Select Event *</label>
+                    <select id="eventSelect" name="event" class="form-input" required>
+                        <option value="">-- Select an event --</option>
+                        <option value="Mindfulness Workshop">Mindfulness Workshop - 25 April 2026</option>
+                        <option value="Gentle Yoga for Beginners">Gentle Yoga for Beginners - 28 April 2026</option>
+                        <option value="Parent Coffee Morning">Parent Coffee Morning - 30 April 2026</option>
+                        <option value="Community Walking Group">Community Walking Group - 2 May 2026</option>
+                        <option value="Senior Social Afternoon">Senior Social Afternoon - 5 May 2026</option>
+                        <option value="Benefits Advice Drop-in">Benefits Advice Drop-in - 7 May 2026</option>
+                    </select>
+                    <div id="eventError" class="error-message hidden">Please select an event</div>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block font-semibold mb-2 text-on-surface">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" class="form-input" placeholder="e.g., Jane Smith" required>
+                    <div id="nameError" class="error-message hidden">Please enter your full name</div>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block font-semibold mb-2 text-on-surface">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="e.g., jane@example.com" required>
+                    <div id="emailError" class="error-message hidden">Please enter a valid email address</div>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block font-semibold mb-2 text-on-surface">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="e.g., 07123 456789">
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block font-semibold mb-2 text-on-surface">Number of Attendees *</label>
+                    <select id="attendees" name="attendees" class="form-input" required>
+                        <option value="1">1 person</option>
+                        <option value="2">2 people</option>
+                        <option value="3">3 people</option>
+                        <option value="4">4 people</option>
+                        <option value="5">5+ people</option>
+                    </select>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="block font-semibold mb-2 text-on-surface">Accessibility Requirements (Optional)</label>
+                    <textarea id="accessibility" name="accessibility" rows="3" class="form-input" placeholder="Please let us know if you have any specific requirements (e.g., wheelchair access, hearing loop, large print materials)..."></textarea>
+                </div>
+                
+                <div class="mb-6">
+                    <label class="flex items-center gap-3">
+                        <input type="checkbox" id="consent" class="w-5 h-5 rounded border-outline" required>
+                        <span class="text-sm text-on-surface-variant">I confirm that the information provided is accurate. *</span>
+                    </label>
+                    <div id="consentError" class="error-message hidden">Please confirm your booking details are accurate</div>
+                </div>
+                
+                <button type="submit" class="w-full bg-primary text-on-primary font-bold py-4 px-8 rounded-xl hover:bg-primary-container transition-colors active:scale-95 touch-target">
+                    Complete Booking
+                </button>
+            </form>
+            
+            <p class="text-xs text-on-surface-variant text-center mt-6">* Required fields. By booking, you agree to our terms and conditions.</p>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="bg-[#f0f4f3] w-full mt-auto rounded-t-3xl flex flex-col items-center text-center p-10 gap-6">
+    <div><span class="font-bold text-[#005050] text-xl">Community Wellbeing Hub</span>
+    <p class="text-sm text-[#3e4948] max-w-sm">123 Civic Plaza, Community City, CC1 2XY<br/>Tel: 0123 456 7890 | Email: hello@wellbeinghub.org</p></div>
+    <nav class="flex flex-wrap justify-center gap-6"><a href="contact.html" class="text-sm text-[#3e4948] hover:text-[#006a6a]">Contact Us</a><a href="services.html" class="text-sm text-[#3e4948] hover:text-[#006a6a]">Quick Links</a><a href="contact.html" class="text-sm text-[#3e4948] hover:text-[#006a6a] underline">Accessibility Statement</a></nav>
+    <div class="pt-6 border-t border-outline-variant w-full opacity-30"></div>
+    <p class="text-sm text-[#3e4948]">© 2026 Community Wellbeing Hub. All rights reserved.</p>
+</footer>
+
+<script>
+// Pre-select event from URL parameter
+const urlParams = new URLSearchParams(window.location.search);
+const eventParam = urlParams.get('event');
+if (eventParam) {
+    const select = document.getElementById('eventSelect');
+    for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value.includes(eventParam) || eventParam.includes(select.options[i].value)) {
+            select.value = select.options[i].value;
+            break;
+        }
+    }
+}
+
+// Form validation and submission
+document.getElementById('bookingFormElement').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    let isValid = true;
+    
+    // Validate event
+    const event = document.getElementById('eventSelect').value;
+    if (!event) {
+        document.getElementById('eventError').classList.remove('hidden');
+        document.getElementById('eventSelect').classList.add('error');
+        isValid = false;
+    } else {
+        document.getElementById('eventError').classList.add('hidden');
+        document.getElementById('eventSelect').classList.remove('error');
+    }
+    
+    // Validate name
+    const name = document.getElementById('fullName').value.trim();
+    if (!name) {
+        document.getElementById('nameError').classList.remove('hidden');
+        document.getElementById('fullName').classList.add('error');
+        isValid = false;
+    } else {
+        document.getElementById('nameError').classList.add('hidden');
+        document.getElementById('fullName').classList.remove('error');
+    }
+    
+    // Validate email
+    const email = document.getElementById('email').value.trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!email || !emailPattern.test(email)) {
+        document.getElementById('emailError').classList.remove('hidden');
+        document.getElementById('email').classList.add('error');
+        isValid = false;
+    } else {
+        document.getElementById('emailError').classList.add('hidden');
+        document.getElementById('email').classList.remove('error');
+    }
+    
+    // Validate consent
+    const consent = document.getElementById('consent').checked;
+    if (!consent) {
+        document.getElementById('consentError').classList.remove('hidden');
+        isValid = false;
+    } else {
+        document.getElementById('consentError').classList.add('hidden');
+    }
+    
+    if (isValid) {
+        // Hide form, show success message
+        document.getElementById('bookingFormElement').style.display = 'none';
+        document.getElementById('successMessage').classList.remove('hidden');
+        
+        // Scroll to top of form
+        document.getElementById('bookingForm').scrollIntoView({ behavior: 'smooth' });
+    }
+});
+</script>
+
+<script src="js/main.js"></script>
+</body>
+</html>
